@@ -4,12 +4,6 @@ import { Observable, throwError } from 'rxjs';
 import { catchError, retry, tap } from 'rxjs/operators';
 import { environment } from '../../../environments/environment';
 
-export interface ApiResponse<T> {
-  data: T;
-  message?: string;
-  status: number;
-}
-
 @Injectable({
   providedIn: 'root',
 })
@@ -21,12 +15,10 @@ export class ApiService {
       'Content-Type': 'application/json',
     }),
   };
-
   constructor(private http: HttpClient) {}
-
   get<T>(endpoint: string, params?: HttpParams): Observable<HttpResponse<T>> {
     const options = params
-      ? { ...this.httpOptions, params, observe: 'response' as 'response' }
+      ? { ...this.httpOptions, params, observe: 'response' as const }
       : { ...this.httpOptions, observe: 'response' as const };
     return this.http.get<T>(`${this.baseUrl}/${endpoint}`, options).pipe(
       retry(1),
@@ -115,7 +107,6 @@ export class ApiService {
         ? `Server Error ${error.status}: ${error.message}`
         : 'Server Error';
     }
-
     console.error('API Error:', error);
     return throwError(() => new Error(errorMessage));
   }
