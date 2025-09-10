@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "newz_froentend": {
+    "newz_frontend": {
       "projectType": "application",
       "schematics": {
         "@schematics/angular:component": {
@@ -25,6 +25,7 @@
                 "glob": "**/*",
                 "input": "public"
               }
+              , "src/assets" 
             ],
             "styles": [
               "src/styles.scss"
@@ -63,10 +64,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "newz_froentend:build:production"
+              "buildTarget": "newz_frontend:build:production"
             },
             "development": {
-              "buildTarget": "newz_froentend:build:development"
+              "buildTarget": "newz_frontend:build:development"
             }
           },
           "defaultConfiguration": "development"

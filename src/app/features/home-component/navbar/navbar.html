@@ -1,0 +1,55 @@
+<nav class="navbar-container">
+    <div class="top-header">
+        <div class="left-section">
+            <button class="subscribe-btn" (click)="onSubscribe()">SUBSCRIBE KHABARGEN</button>
+            <button class="login-btn" (click)="onLogin()">
+                <i class="user-icon">👤</i>
+                LOG IN
+            </button>
+        </div>
+        <div class="right-section">
+            <div class="date-time">
+                <i class="calendar-icon">📅</i>
+                <span class="date">{{ currentDate }}</span>
+                <i class="clock-icon">🕐</i>
+                <span class="time">{{ currentTime }}</span>
+            </div>
+            <div class="language">
+                <span class="lang-label">मूल्याङ्कन</span>
+                <div class="lang-selector">
+                    <span class="current-lang">नेप</span>
+                    <span class="lang-option">English</span>
+                </div>
+            </div>
+            <div class="social-icons">
+                <a href="#" class="social-link facebook">f</a>
+                <a href="#" class="social-link twitter">𝕏</a>
+                <a href="#" class="social-link youtube">▶</a>
+            </div>
+        </div>
+    </div>
+    <div class="main-nav">
+        <div class="nav-content">
+            <ul class="nav-menu">
+                <li *ngFor="let item of menuItems" class="nav-item">
+                    <a [href]="item.link" class="nav-link">{{ item.name }}</a>
+                </li>
+            </ul>
+
+            <button class="search-toggle" (click)="toggleSearch()" [class.active]="showSearch">
+                <i class="search-icon">🔍</i>
+            </button>
+        </div>
+    </div>
+    <div class="search-container" [class.show]="showSearch">
+        <div class="search-wrapper">
+            <form (ngSubmit)="onSearchSubmit()" class="search-form">
+                <input type="text" [(ngModel)]="searchQuery" name='searchQuery' placeholder="खोज्नुहोस्..."
+                    class="search-input" #searchInput>
+                <button type="submit" class="search-submit">
+                    <i class="search-icon">🔍</i>
+                </button>
+            </form>
+        </div>
+    </div>
+</nav>

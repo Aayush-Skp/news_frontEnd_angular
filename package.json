@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:newz_froentend": "node dist/newz_froentend/server/server.mjs"
+    "serve:ssr:newz_frontend": "node dist/newz_frontend/server/server.mjs"
   },
   "prettier": {
     "printWidth": 100,

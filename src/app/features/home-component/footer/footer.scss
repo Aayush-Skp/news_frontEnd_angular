@@ -1,0 +1,319 @@
+.footer-container {
+  background-color: #f8f9fa;
+  color: #333;
+  font-family: 'Arial', sans-serif;
+  border-top: 1px solid #dee2e6;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #2c5530;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #2c5530;
+  padding-bottom: 8px;
+}
+
+/* Company Info Section */
+.company-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.contact-icon {
+  width: 32px;
+  height: 32px;
+  background-color: #5bc0de;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+}
+
+.company-logo {
+  margin-bottom: 20px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.logo-figures {
+  font-size: 32px;
+  color: #2c5530;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.setopati-text {
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c5530;
+  line-height: 1;
+}
+
+.tagline {
+  font-size: 12px;
+  color: #666;
+  margin-top: 2px;
+}
+
+.company-details {
+  line-height: 1.6;
+}
+
+.company-name {
+  font-size: 16px;
+  font-weight: bold;
+  color: #2c5530;
+  margin-bottom: 8px;
+}
+
+.registration {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.contact-info {
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #555;
+}
+
+.address {
+  font-weight: 500;
+}
+
+.phone,
+.email {
+  color: #2c5530;
+}
+
+.advertisement-info {
+  border-top: 1px solid #dee2e6;
+  padding-top: 15px;
+}
+
+.ad-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #2c5530;
+  margin-bottom: 8px;
+}
+
+.ad-numbers {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Social Media Section */
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.social-link:hover {
+  color: #2c5530;
+}
+
+.social-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.social-text {
+  font-size: 14px;
+}
+
+/* Icon styles for different platforms */
+.icon-facebook::before {
+  content: 'f';
+}
+.icon-twitter::before {
+  content: '𝕏';
+}
+.icon-youtube::before {
+  content: '▶';
+}
+.icon-instagram::before {
+  content: '📷';
+}
+.icon-tiktok::before {
+  content: '♪';
+}
+
+/* Navigation Section */
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-link {
+  font-size: 14px;
+  color: #2c5530;
+  text-decoration: none;
+  padding: 5px 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s, color 0.3s;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #1a3d1e;
+  border-bottom-color: #2c5530;
+}
+
+/* Editorial Team Section */
+.team-info {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.team-member {
+  border-bottom: 1px solid #dee2e6;
+  padding-bottom: 10px;
+}
+
+.team-member:last-child {
+  border-bottom: none;
+}
+
+.member-name {
+  font-size: 14px;
+  font-weight: bold;
+  color: #2c5530;
+  margin-bottom: 4px;
+}
+
+.member-role {
+  font-size: 12px;
+  color: #666;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  background-color: #e9ecef;
+  border-top: 1px solid #dee2e6;
+  padding: 15px 0;
+}
+
+.copyright-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #666;
+}
+
+.copyright-text {
+  margin: 0;
+}
+
+.developer-credit {
+  margin: 0;
+}
+
+.developer-link {
+  color: #2c5530;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.developer-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 30px 15px;
+  }
+
+  .copyright-content {
+    flex-direction: column;
+    gap: 8px;
+    text-align: center;
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-content {
+    padding: 20px 15px;
+  }
+
+  .logo-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .setopati-text {
+    font-size: 24px;
+  }
+
+  .section-title {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,83 @@
+<footer class="footer-container">
+    <div class="footer-content">
+        <!-- Company Info Section -->
+        <div class="footer-section company-info">
+            <div class="company-header">
+                <div class="contact-icon">✉️</div>
+                <h3 class="section-title">सम्पर्क</h3>
+            </div>
+
+            <div class="company-logo">
+                <div class="logo-container">
+                    <div class="logo-figures">👥</div>
+                    <div class="logo-text">
+                        <span class="setopati-text">खबर्जेन</span>
+                        <span class="tagline">नेपालको भिडियो पत्रिका</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="company-details">
+                <h4 class="company-name">Khabargen Pvt. Ltd.</h4>
+                <p class="registration">सूचना विभाग दर्ता नं ------</p>
+
+                <div class="contact-info">
+                    <p class="address">Jhamsikhel Lalitpur, Nepal</p>
+                    <p class="phone">01-7777777, 01-5555555</p>
+                    <p class="email">khabargen@gmail.com</p>
+                </div>
+
+                <div class="advertisement-info">
+                    <h4 class="ad-title">बिज्ञापनका लागि</h4>
+                    <p class="ad-numbers">0000000000, 1111111111, 2222222222</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Media Section -->
+        <div class="footer-section social-section">
+            <h3 class="section-title">सोसल मिडिया</h3>
+
+            <div class="social-links">
+                <a *ngFor="let social of socialLinks" (click)="onSocialClick(social)" class="social-link"
+                    [attr.data-platform]="social.icon">
+                    <div class="social-icon" [ngStyle]="{'background-color': social.color}">
+                        <i class="icon" [ngClass]="'icon-' + social.icon"></i>
+                    </div>
+                    <span class="social-text">{{ social.name }}</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Navigation Section -->
+        <div class="footer-section navigation-section">
+            <h3 class="section-title">खबर्जेन</h3>
+
+            <div class="nav-links">
+                <a *ngFor="let link of navigationLinks" (click)="onNavigationClick(link)" class="nav-link">
+                    {{ link.name }}
+                </a>
+            </div>
+        </div>
+
+        <!-- Editorial Team Section -->
+        <div class="footer-section editorial-section">
+            <h3 class="section-title">प्रधान सम्पादक</h3>
+
+            <div class="team-info">
+                <div *ngFor="let member of editorTeam" class="team-member">
+                    <p class="member-name">{{ member.name }}</p>
+                    <p class="member-role">{{ member.role }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Copyright -->
+    <div class="footer-bottom">
+        <div class="copyright-content">
+            <p class="copyright-text">© {{ currentYear }} Khabargen Pvt. Ltd. All rights reserved.</p>
+            <p class="developer-credit">Site by: <a href="#" class="developer-link">Khabargen</a></p>
+        </div>
+    </div>
+</footer>
